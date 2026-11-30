@@ -176,7 +176,7 @@ The Maternity Ward database stores comprehensive information regarding admitted 
 
 3. **Method 3 – CSV Import via phpMyAdmin (`DataImportFiles/`):**
    - Created structured CSV files for `DELIVERY_ROOM`, `PHYSICIAN`, and `MIDWIFE` and imported them directly using the phpMyAdmin Import tool.
-<img width="687" height="155" alt="צילום מסך 2026-12-01 003556" src="https://github.com/user-attachments/assets/c79ec8ce-e882-4041-812f-2aee977d0118" />
+<img width="736" height="155" alt="צילום מסך 2026-12-01 005500" src="https://github.com/user-attachments/assets/8b053013-a432-4011-90a0-c49e0fb2a626" />
 
 ---
 
