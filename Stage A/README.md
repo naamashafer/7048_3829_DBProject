@@ -178,18 +178,23 @@ The Maternity Ward database stores comprehensive information regarding admitted 
    - Created structured CSV files for `DELIVERY_ROOM`, `PHYSICIAN`, and `MIDWIFE` and imported them directly using the phpMyAdmin Import tool.
 <img width="736" height="155" alt="צילום מסך 2026-12-01 005500" src="https://github.com/user-attachments/assets/8b053013-a432-4011-90a0-c49e0fb2a626" />
 
+    ### Final Row Count Verification
+   <img width="1633" height="762" alt="צילום מסך 2026-12-01 005930" src="https://github.com/user-attachments/assets/6793e43b-91c8-4f31-a4cc-e4432b4590a9" />
+
 ---
 
 ## 6. Backup & Restoration Verification
 
 1. **Backup Method 1 – phpMyAdmin UI Export:**
-   - Exported the complete database structure and data via phpMyAdmin into `backup_30_11_2026.sql`.
-   - *(Insert screenshot of UI Export)*
+   - Exported the complete database structure and data via phpMyAdmin into `backup_01_12_2026.sql`.
+<img width="1402" height="523" alt="צילום מסך 2026-12-01 011228" src="https://github.com/user-attachments/assets/aa50a4fc-80e7-467b-a3e8-f7cc7b05927f" />
 
 2. **Backup Method 2 – Command Line (`mysqldump`):**
    - Executed `mysqldump` via terminal to generate a secondary backup file.
-   - *(Insert screenshot of Command Line execution)*
+    <img width="1452" height="267" alt="צילום מסך 2026-12-01 012107" src="https://github.com/user-attachments/assets/6b1a164d-b408-4ca1-a932-57eeb84a408e" />
+
 
 3. **Restoration on a Secondary Machine:**
    - Transferred the backup file to the partner's machine and successfully restored the entire database and records into a fresh schema.
-   - *(Insert screenshot of successful restoration on partner's computer)*
+    <img width="952" height="378" alt="צילום מסך 2026-12-01 012941" src="https://github.com/user-attachments/assets/00e7c9f8-a129-4053-bdb2-44c011f88bf3" />
+
