@@ -1,0 +1,9 @@
+DROP TABLE IF EXISTS assigned_to;
+DROP TABLE IF EXISTS newborn;
+DROP TABLE IF EXISTS birth_event;
+DROP TABLE IF EXISTS admission;
+DROP TABLE IF EXISTS physician;
+DROP TABLE IF EXISTS midwife;
+DROP TABLE IF EXISTS staff_member;
+DROP TABLE IF EXISTS delivery_room;
+DROP TABLE IF EXISTS patient;
