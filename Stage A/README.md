@@ -168,7 +168,7 @@ The Maternity Ward database stores comprehensive information regarding admitted 
 
 1. **Method 1 – GenerateData Web Tool (`generatedataFiles/`):**
    - Used `generatedata.com` to generate 500 realistic records for `PATIENT` and `STAFF_MEMBER` tables in SQL `INSERT` format.
-   - *(Insert screenshot of GenerateData export / execution in phpMyAdmin)*
+<img width="1403" height="742" alt="צילום מסך 2026-12-01 000223" src="https://github.com/user-attachments/assets/a60ae9f3-75cc-4a1a-9193-a723b29b850f" />
 
 2. **Method 2 – Python Script (`Programing/`):**
    - Developed a Python script (`generate_data.py`) to generate 20,000+ records for large transactional tables (`ADMISSION` and `ASSIGNED_TO`) and 500+ records for remaining tables while preserving valid foreign key references.
