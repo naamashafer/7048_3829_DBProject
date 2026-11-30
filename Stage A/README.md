@@ -172,7 +172,7 @@ The Maternity Ward database stores comprehensive information regarding admitted 
 
 2. **Method 2 – Python Script (`Programing/`):**
    - Developed a Python script (`generate_data.py`) to generate 20,000+ records for large transactional tables (`ADMISSION` and `ASSIGNED_TO`) and 500+ records for remaining tables while preserving valid foreign key references.
-   - *(Insert screenshot of Python script execution / row counts in phpMyAdmin)*
+<img width="426" height="41" alt="צילום מסך 2026-12-01 002536" src="https://github.com/user-attachments/assets/4248cddd-cb4f-4565-8425-d68b5cb5e566" />
 
 3. **Method 3 – CSV Import via phpMyAdmin (`DataImportFiles/`):**
    - Created structured CSV files for `DELIVERY_ROOM`, `PHYSICIAN`, and `MIDWIFE` and imported them directly using the phpMyAdmin Import tool.
