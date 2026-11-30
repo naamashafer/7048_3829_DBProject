@@ -1,0 +1,16 @@
+room_id,room_number,floor_wing,room_type,room_status
+1,101,Floor 1 - Wing A,Standard,Available
+2,102,Floor 1 - Wing A,Standard,Available
+3,103,Floor 1 - Wing A,Standard,Occupied
+4,104,Floor 1 - Wing A,Standard,Available
+5,105,Floor 1 - Wing B,Natural,Available
+6,106,Floor 1 - Wing B,Natural,Available
+7,107,Floor 1 - Wing B,Natural,Occupied
+8,108,Floor 1 - Wing B,Natural,Available
+9,201,Floor 2 - Wing A,Operating,Available
+10,202,Floor 2 - Wing A,Operating,Available
+11,203,Floor 2 - Wing A,Operating,Maintenance
+12,204,Floor 2 - Wing A,Operating,Available
+13,301,Floor 3 - Wing B,Triage,Available
+14,302,Floor 3 - Wing B,Triage,Available
+15,303,Floor 3 - Wing B,Triage,Occupied
