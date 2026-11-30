@@ -12,7 +12,7 @@ The Maternity Ward database stores comprehensive information regarding admitted 
 ## 2. Database Diagrams (ERD & DSD)
 
 ### Entity-Relationship Diagram (ERD)
-*(Insert ERD screenshot here)*
+<img width="1190" height="538" alt="image - 2026-11-30T220450 954" src="https://github.com/user-attachments/assets/15b8f7d3-84af-4f4e-b7e6-154873f18493" />
 
 ### Data Structure Diagram (DSD / Relational Schema)
 *(Insert DSD screenshot here)*
