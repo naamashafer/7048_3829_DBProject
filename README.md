@@ -21,7 +21,7 @@
 This system is designed to manage the daily clinical and administrative operations of a hospital's Maternity Ward. It streamlines patient admissions, room allocation (delivery rooms, recovery rooms, and inpatient wards), labor and delivery documentation, newborn registration (including support for multiple births), medical staff scheduling (doctors and midwives), and postpartum discharge workflows.
 
 ### Prototype Application (Google AI Studio)
-* **Live Prototype Link:** [Paste your Google AI Studio link here]
+* **Live Prototype Link:** https://ai.studio/apps/7c03e15a-6fa9-40a2-9049-a89b56eb6f36
 
 ### System Screens (Top-Down Design)
 1. **Screen 1 – Admissions & Room Dashboard:** Register incoming patients, monitor real-time ward occupancy, and assign patients to available rooms.
