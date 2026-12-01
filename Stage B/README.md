@@ -51,8 +51,8 @@
   * Execution: ![update1_run](screenshots/update1_run.png)
   * After: ![update1_after](screenshots/update1_after.png)
 * **Update 2 – Classify Prolonged Natural Births (> 600 Minutes):**
-  * Before: ![update2_before]<img width="1651" height="370" alt="update2_before" src="https://github.com/user-attachments/assets/b3219312-6c45-487e-84cb-1cf1d26dad0a" />
-
+* Before:
+    ![update2_before](https://github.com/המשתמש_האמיתי_שלך/7048_3829_DBProject/blob/main/Stage%20B/screenshots/update2_before.png?raw=true)
   * Execution: ![update2_run](screenshots/update2_run.png)
   * After: ![update2_after](screenshots/update2_after.png)
 * **Update 3 – Close Legacy Active Admissions Prior to 2024:**
