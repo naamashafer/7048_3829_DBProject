@@ -20,12 +20,13 @@
    * Implementation A (`JOIN`):
      ![select1_a](screenshots/select1_a.png)
    * Implementation B (`IN` Subquery):
-     ![select1_b](screenshots/select1_b.png)
+     <img width="1646" height="385" alt="select1_b" src="https://github.com/user-attachments/assets/38b0c329-bc54-419e-8b0f-cabdbe5f1387" />
+
 2. **Query 2 – Delivery Distribution and Average Duration by Delivery Type:**
    * Implementation A (`GROUP BY` & `HAVING`):
-     ![select2_a](screenshots/select2_a.png)
+<img width="1638" height="412" alt="select2_a" src="https://github.com/user-attachments/assets/aef5e6fc-abe9-464e-acca-d353c3d16a79" />
    * Implementation B (Derived Table in `FROM`):
-     ![select2_b](screenshots/select2_b.png)
+<img width="1647" height="410" alt="select2_b" src="https://github.com/user-attachments/assets/ffe3682e-acf4-4a59-ae79-504f3b3635e3" />
 3. **Query 3 – Staff Shift Workload Analysis:**
    * Implementation A (`JOIN` & Aggregation):
      ![select3_a](screenshots/select3_a.png)
@@ -51,14 +52,14 @@
   * Execution: ![update1_run](screenshots/update1_run.png)
   * After: ![update1_after](screenshots/update1_after.png)
 * **Update 2 – Classify Prolonged Natural Births (> 600 Minutes):**
-* Before:
-    ![update2_before](https://github.com/המשתמש_האמיתי_שלך/7048_3829_DBProject/blob/main/Stage%20B/screenshots/update2_before.png?raw=true)
-  * Execution: ![update2_run](screenshots/update2_run.png)
-  * After: ![update2_after](screenshots/update2_after.png)
+  * Before:<img width="1651" height="370" alt="update2_before" src="https://github.com/user-attachments/assets/ed278a9b-10d6-4aaa-b686-b32a942e8640" />
+  * Execution:<img width="1661" height="170" alt="update2_run" src="https://github.com/user-attachments/assets/14d4ed8e-64dc-4056-b647-8462cea6a06a" />
+  * After:<img width="1645" height="372" alt="update2_after" src="https://github.com/user-attachments/assets/d5b07b0e-7804-4cf4-be49-69a277da3e13" />
 * **Update 3 – Close Legacy Active Admissions Prior to 2024:**
-  * Before: ![update3_before](screenshots/update3_before.png)
-  * Execution: ![update3_run](screenshots/update3_run.png)
-  * After: ![update3_after](screenshots/update3_after.png)
+  * Before: <img width="1667" height="301" alt="update3_before" src="https://github.com/user-attachments/assets/77203c39-43e3-4423-91e0-e455fba19530" />
+  * Execution: <img width="1662" height="153" alt="update3_run" src="https://github.com/user-attachments/assets/63f7e540-1786-4389-ac8c-821c54e2f026" />
+  * After: <img width="1660" height="300" alt="update3_after" src="https://github.com/user-attachments/assets/55ec991d-6f21-46cc-a7cf-91b9421a8317" />
+
 
 ### 1.3 Data Deletion Queries (`DELETE`)
 * **Delete 1 – Remove Cancelled Admissions with No Associated Birth Events:**
